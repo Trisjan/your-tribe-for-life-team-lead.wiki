@@ -1,1 +1,1 @@
-Op de dag van 20-09 hebben de eerste 
+Op de dag van 20-09 hebben de eerste jaars hun projecten afgerond en zijn ze begonnen met het schrijven van checkpoints en hun wiki op orde maken. Hier heb ik geholpen bij het begrijpen van de criterium en vertellen hoe ze bewijslast kunnen toevoegen
